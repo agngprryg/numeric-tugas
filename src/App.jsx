@@ -99,13 +99,11 @@ function App() {
     <div className="min-h-screen bg-gray-50 py-8 px-4">
       <div className="max-w-6xl mx-auto">
         <h1 className="text-3xl font-bold text-center text-blue-600 mb-8">
-          Numerical Differentiation Calculator
+          NUMERIK
         </h1>
 
         <div className="bg-white p-6 rounded-lg shadow-md mb-8">
-          <h2 className="text-xl font-semibold mb-4 text-gray-800">
-            Parameters
-          </h2>
+          <h2 className="text-xl font-semibold mb-4 text-gray-800">Uji Coba</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
             {/* <div>
@@ -157,7 +155,7 @@ function App() {
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
-                x value:
+                Nilai X:
               </label>
               <input
                 type="number"
@@ -170,7 +168,7 @@ function App() {
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
-                Initial h value:
+                Nilai H:
               </label>
               <input
                 type="number"
@@ -184,7 +182,7 @@ function App() {
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
-                Number of steps:
+                Langkah:
               </label>
               <input
                 type="number"
@@ -202,7 +200,7 @@ function App() {
               onClick={handleCalculate}
               className="bg-blue-500 hover:bg-blue-600 text-white font-medium py-2 px-4 rounded-md transition-colors"
             >
-              Calculate
+              Coba
             </button>
             <button
               onClick={handleReset}
@@ -216,36 +214,34 @@ function App() {
         {results.length > 0 && (
           <div className="bg-white p-6 rounded-lg shadow-md overflow-x-auto">
             <h2 className="text-xl font-semibold mb-4 text-gray-800">
-              Results for f(x) ={" "}
+              Hasil Dari f(x) ={" "}
               {selectedFunction === "custom"
                 ? customFunc
-                : MATH_FUNCTIONS[selectedFunction].name}
-              at x = {xValue}
+                : MATH_FUNCTIONS[selectedFunction].name}{" "}
+              dari x = {xValue}
             </h2>
             <div className="overflow-x-auto">
               <table className="min-w-full text-black bg-white rounded-lg overflow-hidden">
                 <thead className="bg-blue-500 text-white">
                   <tr>
+                    <th className="px-4 py-2 whitespace-nowrap">Langkah (h)</th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Step Size (h)
+                      Selisih Maju
                     </th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Forward Diff
+                      Error Maju (%)
                     </th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Forward Error (%)
+                      Selisiih Tengah
                     </th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Central Diff
+                      Error Tengah (%)
                     </th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Central Error (%)
+                      Selisih Mundur
                     </th>
                     <th className="px-4 py-2 whitespace-nowrap">
-                      Backward Diff
-                    </th>
-                    <th className="px-4 py-2 whitespace-nowrap">
-                      Backward Error (%)
+                      Error Mundur (%)
                     </th>
                   </tr>
                 </thead>
